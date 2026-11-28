@@ -1,0 +1,11 @@
+dataset:
+  name: lerf_mask
+  data_root: /data/datasets/3dgs_dataset/lerf_mask/data/lerf_mask
+  ckpt_root: /data/datasets/3dgs_dataset/lerf_mask/checkpoint/lerf_mask
+  scenes: [figurines, ramen, teatime]
+
+model:
+  sam2_ckpt: /data/ytt/idea4/checkpoints/sam2_hiera_large.pt
+  tau_occ: 0.08
+  tau_vis_gate: 0.15
+  top_k_parents: 4

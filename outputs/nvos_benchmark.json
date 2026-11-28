@@ -1,0 +1,66 @@
+{
+  "per_target": {
+    "flower": {
+      "mode": "static_3dgs",
+      "mIoU": 97.59,
+      "BIoU": 88.4,
+      "Acc": 99.45
+    },
+    "fortress": {
+      "mode": "anysplat_posefree",
+      "mIoU": 96.82,
+      "BIoU": 79.68,
+      "Acc": 99.41
+    },
+    "horns_center": {
+      "mode": "anysplat_posefree",
+      "mIoU": 93.33,
+      "BIoU": 64.8,
+      "Acc": 98.83
+    },
+    "horns_left": {
+      "mode": "anysplat_posefree",
+      "mIoU": 87.45,
+      "BIoU": 76.03,
+      "Acc": 99.22
+    },
+    "orchids": {
+      "mode": "static_3dgs",
+      "mIoU": 75.49,
+      "BIoU": 67.29,
+      "Acc": 95.95
+    },
+    "fern": {
+      "mode": "anysplat_posefree",
+      "mIoU": 82.22,
+      "BIoU": 44.35,
+      "Acc": 94.25
+    },
+    "leaves": {
+      "mode": "anysplat_posefree",
+      "mIoU": 95.01,
+      "BIoU": 86.08,
+      "Acc": 99.69
+    },
+    "trex": {
+      "mode": "anysplat_posefree",
+      "mIoU": 78.71,
+      "BIoU": 73.96,
+      "Acc": 96.99
+    }
+  },
+  "summary": {
+    "static_3dgs_avg": {
+      "n_targets": 2,
+      "mIoU": 86.54,
+      "BIoU": 77.84,
+      "Acc": 97.7
+    },
+    "all_8_targets_avg": {
+      "n_targets": 8,
+      "mIoU": 88.33,
+      "BIoU": 72.57,
+      "Acc": 97.97
+    }
+  }
+}

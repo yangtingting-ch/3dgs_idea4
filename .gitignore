@@ -1,0 +1,9 @@
+checkpoints/
+third_party/
+__pycache__/
+*.pyc
+*.ply
+*.pth
+*.pt
+*.tgz
+outputs/vis*/

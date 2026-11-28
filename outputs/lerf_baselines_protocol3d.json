@@ -1,0 +1,162 @@
+{
+  "per_scene": {
+    "figurines": {
+      "flashsplat_seq": {
+        "mIoU@1": 29.21,
+        "mIoU@2": 49.26,
+        "mIoU@3": 49.54,
+        "BIoU@1": 28.59,
+        "BIoU@2": 48.16,
+        "BIoU@3": 48.67
+      },
+      "voting3d_seq": {
+        "mIoU@1": 36.67,
+        "mIoU@2": 61.0,
+        "mIoU@3": 62.77,
+        "BIoU@1": 35.09,
+        "BIoU@2": 58.6,
+        "BIoU@3": 60.33
+      },
+      "flashsplat_geomem": {
+        "mIoU@1": 77.61,
+        "mIoU@2": 76.95,
+        "mIoU@3": 89.44,
+        "BIoU@1": 76.72,
+        "BIoU@2": 75.73,
+        "BIoU@3": 87.95
+      },
+      "voting3d_geomem": {
+        "mIoU@1": 76.15,
+        "mIoU@2": 74.92,
+        "mIoU@3": 89.43,
+        "BIoU@1": 74.26,
+        "BIoU@2": 72.81,
+        "BIoU@3": 87.11
+      },
+      "geomem_field": {
+        "mIoU@1": 78.63,
+        "mIoU@2": 85.45,
+        "mIoU@3": 89.31,
+        "BIoU@1": 77.72,
+        "BIoU@2": 83.57,
+        "BIoU@3": 87.67
+      }
+    },
+    "ramen": {
+      "flashsplat_seq": {
+        "mIoU@1": 50.95,
+        "mIoU@2": 63.6,
+        "mIoU@3": 82.11,
+        "BIoU@1": 46.98,
+        "BIoU@2": 58.04,
+        "BIoU@3": 77.51
+      },
+      "voting3d_seq": {
+        "mIoU@1": 45.75,
+        "mIoU@2": 45.02,
+        "mIoU@3": 75.01,
+        "BIoU@1": 42.07,
+        "BIoU@2": 42.41,
+        "BIoU@3": 69.27
+      },
+      "flashsplat_geomem": {
+        "mIoU@1": 72.8,
+        "mIoU@2": 89.49,
+        "mIoU@3": 88.51,
+        "BIoU@1": 64.06,
+        "BIoU@2": 82.75,
+        "BIoU@3": 81.3
+      },
+      "voting3d_geomem": {
+        "mIoU@1": 71.29,
+        "mIoU@2": 87.95,
+        "mIoU@3": 90.15,
+        "BIoU@1": 61.97,
+        "BIoU@2": 78.03,
+        "BIoU@3": 80.86
+      },
+      "geomem_field": {
+        "mIoU@1": 73.54,
+        "mIoU@2": 92.59,
+        "mIoU@3": 92.65,
+        "BIoU@1": 65.01,
+        "BIoU@2": 85.11,
+        "BIoU@3": 85.64
+      }
+    },
+    "teatime": {
+      "flashsplat_seq": {
+        "mIoU@1": 25.02,
+        "mIoU@2": 36.01,
+        "mIoU@3": 36.57,
+        "BIoU@1": 24.45,
+        "BIoU@2": 35.46,
+        "BIoU@3": 36.28
+      },
+      "voting3d_seq": {
+        "mIoU@1": 37.49,
+        "mIoU@2": 59.93,
+        "mIoU@3": 66.47,
+        "BIoU@1": 34.01,
+        "BIoU@2": 55.05,
+        "BIoU@3": 61.48
+      },
+      "flashsplat_geomem": {
+        "mIoU@1": 67.73,
+        "mIoU@2": 91.6,
+        "mIoU@3": 91.63,
+        "BIoU@1": 65.02,
+        "BIoU@2": 88.84,
+        "BIoU@3": 88.88
+      },
+      "voting3d_geomem": {
+        "mIoU@1": 67.65,
+        "mIoU@2": 89.69,
+        "mIoU@3": 89.8,
+        "BIoU@1": 64.34,
+        "BIoU@2": 86.53,
+        "BIoU@3": 86.64
+      },
+      "geomem_field": {
+        "mIoU@1": 68.64,
+        "mIoU@2": 90.93,
+        "mIoU@3": 88.33,
+        "BIoU@1": 65.85,
+        "BIoU@2": 88.3,
+        "BIoU@3": 85.71
+      }
+    }
+  },
+  "overall": {
+    "flashsplat_seq": {
+      "mIoU@1": 35.06,
+      "mIoU@2": 49.62,
+      "mIoU@3": 56.07,
+      "BIoU@3": 54.15
+    },
+    "voting3d_seq": {
+      "mIoU@1": 39.97,
+      "mIoU@2": 55.32,
+      "mIoU@3": 68.08,
+      "BIoU@3": 63.69
+    },
+    "flashsplat_geomem": {
+      "mIoU@1": 72.71,
+      "mIoU@2": 86.01,
+      "mIoU@3": 89.86,
+      "BIoU@3": 86.04
+    },
+    "voting3d_geomem": {
+      "mIoU@1": 71.7,
+      "mIoU@2": 84.19,
+      "mIoU@3": 89.79,
+      "BIoU@3": 84.87
+    },
+    "geomem_field": {
+      "mIoU@1": 73.6,
+      "mIoU@2": 89.66,
+      "mIoU@3": 90.1,
+      "BIoU@3": 86.34
+    }
+  }
+}

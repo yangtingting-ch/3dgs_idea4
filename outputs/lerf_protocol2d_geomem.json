@@ -1,0 +1,307 @@
+{
+  "protocol": "Protocol-2D",
+  "per_scene": {
+    "figurines": {
+      "sam2_seq": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 95.44,
+        "mIoU@1": 47.32,
+        "BIoU@1": 46.26,
+        "xIoU@1": 37.5,
+        "mIoU@2": 69.29,
+        "BIoU@2": 67.09,
+        "xIoU@2": 59.6,
+        "mIoU@3": 83.89,
+        "BIoU@3": 81.95,
+        "xIoU@3": 75.58
+      },
+      "sam2_pcd": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 92.81,
+        "mIoU@1": 57.04,
+        "BIoU@1": 56.12,
+        "xIoU@1": 50.45,
+        "mIoU@2": 80.9,
+        "BIoU@2": 79.23,
+        "xIoU@2": 81.5,
+        "mIoU@3": 89.63,
+        "BIoU@3": 87.96,
+        "xIoU@3": 94.69
+      },
+      "geomem_mst": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 90.88,
+        "mIoU@1": 57.03,
+        "BIoU@1": 55.95,
+        "xIoU@1": 50.45,
+        "mIoU@2": 82.04,
+        "BIoU@2": 80.62,
+        "xIoU@2": 83.77,
+        "mIoU@3": 86.59,
+        "BIoU@3": 84.73,
+        "xIoU@3": 95.23
+      },
+      "geomem_warp": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 104.47,
+        "mIoU@1": 57.0,
+        "BIoU@1": 55.94,
+        "xIoU@1": 50.41,
+        "mIoU@2": 82.1,
+        "BIoU@2": 80.67,
+        "xIoU@2": 83.82,
+        "mIoU@3": 83.12,
+        "BIoU@3": 81.39,
+        "xIoU@3": 84.96
+      },
+      "geomem_prompt": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 122.3,
+        "mIoU@1": 66.28,
+        "BIoU@1": 65.37,
+        "xIoU@1": 62.78,
+        "mIoU@2": 84.34,
+        "BIoU@2": 82.63,
+        "xIoU@2": 87.42,
+        "mIoU@3": 83.92,
+        "BIoU@3": 81.82,
+        "xIoU@3": 81.34
+      },
+      "geomem_3dgs": {
+        "cache_time_s": 8.468,
+        "latency_ms_per_click": 303.66,
+        "mIoU@1": 67.06,
+        "BIoU@1": 66.39,
+        "xIoU@1": 64.13,
+        "mIoU@2": 86.29,
+        "BIoU@2": 83.66,
+        "xIoU@2": 89.08,
+        "mIoU@3": 87.25,
+        "BIoU@3": 84.46,
+        "xIoU@3": 85.62
+      }
+    },
+    "ramen": {
+      "sam2_seq": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 67.31,
+        "mIoU@1": 69.16,
+        "BIoU@1": 62.35,
+        "xIoU@1": 66.58,
+        "mIoU@2": 77.22,
+        "BIoU@2": 69.79,
+        "xIoU@2": 74.85,
+        "mIoU@3": 91.13,
+        "BIoU@3": 85.58,
+        "xIoU@3": 83.33
+      },
+      "sam2_pcd": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 65.12,
+        "mIoU@1": 74.79,
+        "BIoU@1": 67.81,
+        "xIoU@1": 75.02,
+        "mIoU@2": 80.85,
+        "BIoU@2": 74.29,
+        "xIoU@2": 84.93,
+        "mIoU@3": 94.3,
+        "BIoU@3": 90.33,
+        "xIoU@3": 91.47
+      },
+      "geomem_mst": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 59.44,
+        "mIoU@1": 74.91,
+        "BIoU@1": 67.94,
+        "xIoU@1": 75.21,
+        "mIoU@2": 80.8,
+        "BIoU@2": 74.27,
+        "xIoU@2": 84.89,
+        "mIoU@3": 94.46,
+        "BIoU@3": 90.49,
+        "xIoU@3": 92.72
+      },
+      "geomem_warp": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 74.0,
+        "mIoU@1": 74.9,
+        "BIoU@1": 67.92,
+        "xIoU@1": 75.19,
+        "mIoU@2": 80.82,
+        "BIoU@2": 74.28,
+        "xIoU@2": 84.95,
+        "mIoU@3": 94.49,
+        "BIoU@3": 90.49,
+        "xIoU@3": 92.78
+      },
+      "geomem_prompt": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 77.34,
+        "mIoU@1": 73.56,
+        "BIoU@1": 66.59,
+        "xIoU@1": 73.19,
+        "mIoU@2": 80.88,
+        "BIoU@2": 74.34,
+        "xIoU@2": 84.74,
+        "mIoU@3": 94.62,
+        "BIoU@3": 90.63,
+        "xIoU@3": 92.85
+      },
+      "geomem_3dgs": {
+        "cache_time_s": 2.368,
+        "latency_ms_per_click": 203.25,
+        "mIoU@1": 73.05,
+        "BIoU@1": 64.92,
+        "xIoU@1": 72.3,
+        "mIoU@2": 82.69,
+        "BIoU@2": 72.18,
+        "xIoU@2": 82.63,
+        "mIoU@3": 86.46,
+        "BIoU@3": 76.44,
+        "xIoU@3": 85.66
+      }
+    },
+    "teatime": {
+      "sam2_seq": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 36.88,
+        "mIoU@1": 79.61,
+        "BIoU@1": 77.42,
+        "xIoU@1": 66.53,
+        "mIoU@2": 83.78,
+        "BIoU@2": 80.74,
+        "xIoU@2": 86.68,
+        "mIoU@3": 90.41,
+        "BIoU@3": 88.97,
+        "xIoU@3": 90.41
+      },
+      "sam2_pcd": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 35.79,
+        "mIoU@1": 80.0,
+        "BIoU@1": 77.96,
+        "xIoU@1": 68.09,
+        "mIoU@2": 84.9,
+        "BIoU@2": 81.99,
+        "xIoU@2": 91.88,
+        "mIoU@3": 90.43,
+        "BIoU@3": 88.99,
+        "xIoU@3": 90.43
+      },
+      "geomem_mst": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 47.97,
+        "mIoU@1": 80.0,
+        "BIoU@1": 77.96,
+        "xIoU@1": 68.09,
+        "mIoU@2": 84.9,
+        "BIoU@2": 81.99,
+        "xIoU@2": 91.88,
+        "mIoU@3": 90.43,
+        "BIoU@3": 88.99,
+        "xIoU@3": 90.43
+      },
+      "geomem_warp": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 45.16,
+        "mIoU@1": 80.0,
+        "BIoU@1": 78.11,
+        "xIoU@1": 68.1,
+        "mIoU@2": 84.88,
+        "BIoU@2": 81.97,
+        "xIoU@2": 91.92,
+        "mIoU@3": 90.43,
+        "BIoU@3": 89.06,
+        "xIoU@3": 90.43
+      },
+      "geomem_prompt": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 46.55,
+        "mIoU@1": 80.0,
+        "BIoU@1": 78.11,
+        "xIoU@1": 68.1,
+        "mIoU@2": 84.88,
+        "BIoU@2": 81.97,
+        "xIoU@2": 91.92,
+        "mIoU@3": 90.43,
+        "BIoU@3": 89.06,
+        "xIoU@3": 90.43
+      },
+      "geomem_3dgs": {
+        "cache_time_s": 4.788,
+        "latency_ms_per_click": 162.11,
+        "mIoU@1": 79.27,
+        "BIoU@1": 77.63,
+        "xIoU@1": 66.61,
+        "mIoU@2": 88.62,
+        "BIoU@2": 86.4,
+        "xIoU@2": 94.82,
+        "mIoU@3": 91.73,
+        "BIoU@3": 90.58,
+        "xIoU@3": 97.57
+      }
+    }
+  },
+  "overall": {
+    "sam2_seq": {
+      "mIoU@1": 65.36,
+      "mIoU@2": 76.76,
+      "mIoU@3": 88.48,
+      "BIoU@1": 62.01,
+      "BIoU@2": 72.54,
+      "BIoU@3": 85.5,
+      "xIoU@1": 56.87,
+      "latency_ms_per_click": 66.54
+    },
+    "sam2_pcd": {
+      "mIoU@1": 70.61,
+      "mIoU@2": 82.22,
+      "mIoU@3": 91.45,
+      "BIoU@1": 67.3,
+      "BIoU@2": 78.5,
+      "BIoU@3": 89.09,
+      "xIoU@1": 64.52,
+      "latency_ms_per_click": 64.57
+    },
+    "geomem_mst": {
+      "mIoU@1": 70.65,
+      "mIoU@2": 82.58,
+      "mIoU@3": 90.49,
+      "BIoU@1": 67.28,
+      "BIoU@2": 78.96,
+      "BIoU@3": 88.07,
+      "xIoU@1": 64.58,
+      "latency_ms_per_click": 66.1
+    },
+    "geomem_warp": {
+      "mIoU@1": 70.63,
+      "mIoU@2": 82.6,
+      "mIoU@3": 89.35,
+      "BIoU@1": 67.32,
+      "BIoU@2": 78.97,
+      "BIoU@3": 86.98,
+      "xIoU@1": 64.57,
+      "latency_ms_per_click": 74.54
+    },
+    "geomem_prompt": {
+      "mIoU@1": 73.28,
+      "mIoU@2": 83.37,
+      "mIoU@3": 89.66,
+      "BIoU@1": 70.02,
+      "BIoU@2": 79.65,
+      "BIoU@3": 87.17,
+      "xIoU@1": 68.02,
+      "latency_ms_per_click": 82.06
+    },
+    "geomem_3dgs": {
+      "mIoU@1": 73.13,
+      "mIoU@2": 85.87,
+      "mIoU@3": 88.48,
+      "BIoU@1": 69.65,
+      "BIoU@2": 80.75,
+      "BIoU@3": 83.83,
+      "xIoU@1": 67.68,
+      "latency_ms_per_click": 223.01
+    }
+  }
+}

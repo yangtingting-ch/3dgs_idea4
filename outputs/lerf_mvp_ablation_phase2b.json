@@ -1,0 +1,306 @@
+{
+  "per_scene": {
+    "figurines": {
+      "sam2_seq": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 98.85,
+        "mIoU@1": 47.32,
+        "BIoU@1": 46.27,
+        "xIoU@1": 37.51,
+        "mIoU@2": 69.29,
+        "BIoU@2": 67.07,
+        "xIoU@2": 59.65,
+        "mIoU@3": 83.85,
+        "BIoU@3": 81.9,
+        "xIoU@3": 75.6
+      },
+      "sam2_pcd": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 87.84,
+        "mIoU@1": 57.03,
+        "BIoU@1": 56.12,
+        "xIoU@1": 50.45,
+        "mIoU@2": 73.45,
+        "BIoU@2": 71.24,
+        "xIoU@2": 66.6,
+        "mIoU@3": 83.88,
+        "BIoU@3": 82.28,
+        "xIoU@3": 76.01
+      },
+      "ours_3d_gran": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 108.19,
+        "mIoU@1": 52.98,
+        "BIoU@1": 52.06,
+        "xIoU@1": 47.68,
+        "mIoU@2": 73.02,
+        "BIoU@2": 70.77,
+        "xIoU@2": 66.24,
+        "mIoU@3": 83.8,
+        "BIoU@3": 82.22,
+        "xIoU@3": 75.97
+      },
+      "ours_orbit": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 294.29,
+        "mIoU@1": 71.46,
+        "BIoU@1": 70.69,
+        "xIoU@1": 72.33,
+        "mIoU@2": 84.86,
+        "BIoU@2": 83.74,
+        "xIoU@2": 90.15,
+        "mIoU@3": 92.91,
+        "BIoU@3": 91.71,
+        "xIoU@3": 93.59
+      },
+      "ours_full": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 705.05,
+        "mIoU@1": 71.44,
+        "BIoU@1": 70.74,
+        "xIoU@1": 72.29,
+        "mIoU@2": 81.48,
+        "BIoU@2": 80.36,
+        "xIoU@2": 90.28,
+        "mIoU@3": 90.93,
+        "BIoU@3": 89.73,
+        "xIoU@3": 93.67
+      },
+      "ours_3d_pure": {
+        "cache_time_s": 9.757,
+        "latency_ms_per_click": 567.78,
+        "mIoU@1": 69.99,
+        "BIoU@1": 69.26,
+        "xIoU@1": 70.44,
+        "mIoU@2": 89.16,
+        "BIoU@2": 87.43,
+        "xIoU@2": 89.57,
+        "mIoU@3": 91.97,
+        "BIoU@3": 90.58,
+        "xIoU@3": 92.29
+      }
+    },
+    "ramen": {
+      "sam2_seq": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 56.23,
+        "mIoU@1": 69.17,
+        "BIoU@1": 62.41,
+        "xIoU@1": 66.58,
+        "mIoU@2": 79.16,
+        "BIoU@2": 72.06,
+        "xIoU@2": 80.82,
+        "mIoU@3": 92.89,
+        "BIoU@3": 88.96,
+        "xIoU@3": 86.13
+      },
+      "sam2_pcd": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 59.81,
+        "mIoU@1": 74.8,
+        "BIoU@1": 67.89,
+        "xIoU@1": 75.04,
+        "mIoU@2": 74.42,
+        "BIoU@2": 67.96,
+        "xIoU@2": 73.94,
+        "mIoU@3": 92.88,
+        "BIoU@3": 89.02,
+        "xIoU@3": 86.04
+      },
+      "ours_3d_gran": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 57.57,
+        "mIoU@1": 74.8,
+        "BIoU@1": 67.89,
+        "xIoU@1": 75.04,
+        "mIoU@2": 74.42,
+        "BIoU@2": 67.96,
+        "xIoU@2": 73.94,
+        "mIoU@3": 92.88,
+        "BIoU@3": 89.02,
+        "xIoU@3": 86.04
+      },
+      "ours_orbit": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 66.19,
+        "mIoU@1": 74.8,
+        "BIoU@1": 67.89,
+        "xIoU@1": 75.04,
+        "mIoU@2": 74.42,
+        "BIoU@2": 67.96,
+        "xIoU@2": 73.94,
+        "mIoU@3": 92.88,
+        "BIoU@3": 89.02,
+        "xIoU@3": 86.04
+      },
+      "ours_full": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 217.78,
+        "mIoU@1": 74.86,
+        "BIoU@1": 68.02,
+        "xIoU@1": 75.07,
+        "mIoU@2": 74.54,
+        "BIoU@2": 68.09,
+        "xIoU@2": 74.1,
+        "mIoU@3": 93.28,
+        "BIoU@3": 89.32,
+        "xIoU@3": 86.83
+      },
+      "ours_3d_pure": {
+        "cache_time_s": 2.233,
+        "latency_ms_per_click": 186.81,
+        "mIoU@1": 73.67,
+        "BIoU@1": 65.52,
+        "xIoU@1": 73.3,
+        "mIoU@2": 76.36,
+        "BIoU@2": 66.58,
+        "xIoU@2": 74.94,
+        "mIoU@3": 82.91,
+        "BIoU@3": 73.22,
+        "xIoU@3": 76.56
+      }
+    },
+    "teatime": {
+      "sam2_seq": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 32.77,
+        "mIoU@1": 79.61,
+        "BIoU@1": 77.43,
+        "xIoU@1": 66.38,
+        "mIoU@2": 83.81,
+        "BIoU@2": 80.85,
+        "xIoU@2": 86.57,
+        "mIoU@3": 90.42,
+        "BIoU@3": 88.97,
+        "xIoU@3": 90.42
+      },
+      "sam2_pcd": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 37.64,
+        "mIoU@1": 80.03,
+        "BIoU@1": 78.11,
+        "xIoU@1": 68.09,
+        "mIoU@2": 84.68,
+        "BIoU@2": 81.82,
+        "xIoU@2": 86.57,
+        "mIoU@3": 90.4,
+        "BIoU@3": 88.94,
+        "xIoU@3": 90.4
+      },
+      "ours_3d_gran": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 36.84,
+        "mIoU@1": 80.03,
+        "BIoU@1": 78.11,
+        "xIoU@1": 68.09,
+        "mIoU@2": 84.68,
+        "BIoU@2": 81.82,
+        "xIoU@2": 86.57,
+        "mIoU@3": 90.4,
+        "BIoU@3": 88.94,
+        "xIoU@3": 90.4
+      },
+      "ours_orbit": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 54.72,
+        "mIoU@1": 80.03,
+        "BIoU@1": 78.11,
+        "xIoU@1": 68.09,
+        "mIoU@2": 84.94,
+        "BIoU@2": 82.08,
+        "xIoU@2": 91.73,
+        "mIoU@3": 90.38,
+        "BIoU@3": 88.93,
+        "xIoU@3": 90.38
+      },
+      "ours_full": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 163.05,
+        "mIoU@1": 80.02,
+        "BIoU@1": 78.76,
+        "xIoU@1": 68.17,
+        "mIoU@2": 85.0,
+        "BIoU@2": 82.36,
+        "xIoU@2": 92.01,
+        "mIoU@3": 90.51,
+        "BIoU@3": 89.35,
+        "xIoU@3": 90.51
+      },
+      "ours_3d_pure": {
+        "cache_time_s": 4.678,
+        "latency_ms_per_click": 154.36,
+        "mIoU@1": 79.66,
+        "BIoU@1": 78.09,
+        "xIoU@1": 67.11,
+        "mIoU@2": 89.11,
+        "BIoU@2": 86.94,
+        "xIoU@2": 94.42,
+        "mIoU@3": 91.95,
+        "BIoU@3": 90.9,
+        "xIoU@3": 91.95
+      }
+    }
+  },
+  "overall": {
+    "sam2_seq": {
+      "mIoU@1": 65.37,
+      "mIoU@2": 77.42,
+      "mIoU@3": 89.05,
+      "BIoU@1": 62.04,
+      "BIoU@2": 73.33,
+      "BIoU@3": 86.61,
+      "xIoU@1": 56.82,
+      "latency_ms_per_click": 62.62
+    },
+    "sam2_pcd": {
+      "mIoU@1": 70.62,
+      "mIoU@2": 77.52,
+      "mIoU@3": 89.05,
+      "BIoU@1": 67.37,
+      "BIoU@2": 73.67,
+      "BIoU@3": 86.75,
+      "xIoU@1": 64.53,
+      "latency_ms_per_click": 61.76
+    },
+    "ours_3d_gran": {
+      "mIoU@1": 69.27,
+      "mIoU@2": 77.37,
+      "mIoU@3": 89.03,
+      "BIoU@1": 66.02,
+      "BIoU@2": 73.52,
+      "BIoU@3": 86.73,
+      "xIoU@1": 63.6,
+      "latency_ms_per_click": 67.53
+    },
+    "ours_orbit": {
+      "mIoU@1": 75.43,
+      "mIoU@2": 81.41,
+      "mIoU@3": 92.06,
+      "BIoU@1": 72.23,
+      "BIoU@2": 77.93,
+      "BIoU@3": 89.89,
+      "xIoU@1": 71.82,
+      "latency_ms_per_click": 138.4
+    },
+    "ours_full": {
+      "mIoU@1": 75.44,
+      "mIoU@2": 80.34,
+      "mIoU@3": 91.57,
+      "BIoU@1": 72.51,
+      "BIoU@2": 76.94,
+      "BIoU@3": 89.47,
+      "xIoU@1": 71.84,
+      "latency_ms_per_click": 361.96
+    },
+    "ours_3d_pure": {
+      "mIoU@1": 74.44,
+      "mIoU@2": 84.88,
+      "mIoU@3": 88.94,
+      "BIoU@1": 70.96,
+      "BIoU@2": 80.32,
+      "BIoU@3": 84.9,
+      "xIoU@1": 70.28,
+      "latency_ms_per_click": 302.98
+    }
+  }
+}

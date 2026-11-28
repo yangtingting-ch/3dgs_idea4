@@ -1,0 +1,288 @@
+{
+  "protocol": "Protocol-3D-NVOS",
+  "per_target": {
+    "flower": {
+      "sam2_seq": {
+        "mIoU": 97.71,
+        "BIoU": 89.44,
+        "Acc": 99.48,
+        "source": "colmap_3dgs"
+      },
+      "sam2_pcd": {
+        "mIoU": 97.82,
+        "BIoU": 89.17,
+        "Acc": 99.5,
+        "source": "colmap_3dgs"
+      },
+      "geomem_mst": {
+        "mIoU": 97.86,
+        "BIoU": 89.28,
+        "Acc": 99.51,
+        "source": "colmap_3dgs"
+      },
+      "geomem_warp": {
+        "mIoU": 97.85,
+        "BIoU": 89.26,
+        "Acc": 99.51,
+        "source": "colmap_3dgs"
+      },
+      "geomem_prompt": {
+        "mIoU": 97.85,
+        "BIoU": 89.26,
+        "Acc": 99.51,
+        "source": "colmap_3dgs"
+      }
+    },
+    "fortress": {
+      "sam2_seq": {
+        "mIoU": 90.5,
+        "BIoU": 27.74,
+        "Acc": 98.22,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 90.21,
+        "BIoU": 27.46,
+        "Acc": 98.17,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 90.51,
+        "BIoU": 27.76,
+        "Acc": 98.23,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 90.49,
+        "BIoU": 27.75,
+        "Acc": 98.22,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 90.49,
+        "BIoU": 27.75,
+        "Acc": 98.22,
+        "source": "static_3dgs_reg"
+      }
+    },
+    "horns_center": {
+      "sam2_seq": {
+        "mIoU": 66.63,
+        "BIoU": 34.07,
+        "Acc": 94.18,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 91.19,
+        "BIoU": 44.24,
+        "Acc": 98.46,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 89.96,
+        "BIoU": 43.67,
+        "Acc": 98.24,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 89.96,
+        "BIoU": 43.67,
+        "Acc": 98.24,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 89.96,
+        "BIoU": 43.67,
+        "Acc": 98.24,
+        "source": "static_3dgs_reg"
+      }
+    },
+    "horns_left": {
+      "sam2_seq": {
+        "mIoU": 85.58,
+        "BIoU": 67.47,
+        "Acc": 99.1,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 83.53,
+        "BIoU": 65.8,
+        "Acc": 98.95,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 84.1,
+        "BIoU": 66.28,
+        "Acc": 98.99,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 84.11,
+        "BIoU": 66.28,
+        "Acc": 98.99,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 84.11,
+        "BIoU": 66.28,
+        "Acc": 98.99,
+        "source": "static_3dgs_reg"
+      }
+    },
+    "orchids": {
+      "sam2_seq": {
+        "mIoU": 73.64,
+        "BIoU": 66.38,
+        "Acc": 95.67,
+        "source": "colmap_3dgs"
+      },
+      "sam2_pcd": {
+        "mIoU": 87.99,
+        "BIoU": 81.48,
+        "Acc": 98.02,
+        "source": "colmap_3dgs"
+      },
+      "geomem_mst": {
+        "mIoU": 84.43,
+        "BIoU": 77.28,
+        "Acc": 97.44,
+        "source": "colmap_3dgs"
+      },
+      "geomem_warp": {
+        "mIoU": 84.68,
+        "BIoU": 77.59,
+        "Acc": 97.48,
+        "source": "colmap_3dgs"
+      },
+      "geomem_prompt": {
+        "mIoU": 84.68,
+        "BIoU": 77.59,
+        "Acc": 97.48,
+        "source": "colmap_3dgs"
+      }
+    },
+    "fern": {
+      "sam2_seq": {
+        "mIoU": 83.89,
+        "BIoU": 73.4,
+        "Acc": 94.87,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 83.95,
+        "BIoU": 73.45,
+        "Acc": 94.89,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 83.93,
+        "BIoU": 73.42,
+        "Acc": 94.88,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 83.93,
+        "BIoU": 73.41,
+        "Acc": 94.88,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 83.93,
+        "BIoU": 73.41,
+        "Acc": 94.88,
+        "source": "static_3dgs_reg"
+      }
+    },
+    "leaves": {
+      "sam2_seq": {
+        "mIoU": 93.08,
+        "BIoU": 79.09,
+        "Acc": 99.57,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 93.11,
+        "BIoU": 79.26,
+        "Acc": 99.57,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 93.23,
+        "BIoU": 79.57,
+        "Acc": 99.58,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 93.23,
+        "BIoU": 79.56,
+        "Acc": 99.58,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 93.23,
+        "BIoU": 79.56,
+        "Acc": 99.58,
+        "source": "static_3dgs_reg"
+      }
+    },
+    "trex": {
+      "sam2_seq": {
+        "mIoU": 86.02,
+        "BIoU": 84.07,
+        "Acc": 98.21,
+        "source": "static_3dgs_reg"
+      },
+      "sam2_pcd": {
+        "mIoU": 82.04,
+        "BIoU": 79.84,
+        "Acc": 97.46,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_mst": {
+        "mIoU": 82.7,
+        "BIoU": 80.54,
+        "Acc": 97.59,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_warp": {
+        "mIoU": 82.71,
+        "BIoU": 80.56,
+        "Acc": 97.59,
+        "source": "static_3dgs_reg"
+      },
+      "geomem_prompt": {
+        "mIoU": 82.71,
+        "BIoU": 80.56,
+        "Acc": 97.59,
+        "source": "static_3dgs_reg"
+      }
+    }
+  },
+  "summary": {
+    "sam2_seq": {
+      "mIoU": 84.63,
+      "BIoU": 65.21,
+      "Acc": 97.41
+    },
+    "sam2_pcd": {
+      "mIoU": 88.73,
+      "BIoU": 67.59,
+      "Acc": 98.13
+    },
+    "geomem_mst": {
+      "mIoU": 88.34,
+      "BIoU": 67.22,
+      "Acc": 98.06
+    },
+    "geomem_warp": {
+      "mIoU": 88.37,
+      "BIoU": 67.26,
+      "Acc": 98.06
+    },
+    "geomem_prompt": {
+      "mIoU": 88.37,
+      "BIoU": 67.26,
+      "Acc": 98.06
+    }
+  }
+}

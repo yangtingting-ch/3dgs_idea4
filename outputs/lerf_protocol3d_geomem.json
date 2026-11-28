@@ -1,0 +1,168 @@
+{
+  "protocol": "Protocol-3D",
+  "per_scene": {
+    "figurines": {
+      "sam2_seq": {
+        "unseen_mIoU@1": 54.13,
+        "unseen_BIoU@1": 52.69,
+        "unseen_mIoU@2": 67.57,
+        "unseen_BIoU@2": 65.04,
+        "unseen_mIoU@3": 68.36,
+        "unseen_BIoU@3": 66.43
+      },
+      "sam2_pcd": {
+        "unseen_mIoU@1": 73.93,
+        "unseen_BIoU@1": 72.55,
+        "unseen_mIoU@2": 74.66,
+        "unseen_BIoU@2": 72.09,
+        "unseen_mIoU@3": 73.31,
+        "unseen_BIoU@3": 70.69
+      },
+      "geomem_mst": {
+        "unseen_mIoU@1": 73.37,
+        "unseen_BIoU@1": 71.91,
+        "unseen_mIoU@2": 60.46,
+        "unseen_BIoU@2": 58.79,
+        "unseen_mIoU@3": 66.49,
+        "unseen_BIoU@3": 64.27
+      },
+      "geomem_warp": {
+        "unseen_mIoU@1": 70.54,
+        "unseen_BIoU@1": 69.44,
+        "unseen_mIoU@2": 57.01,
+        "unseen_BIoU@2": 55.67,
+        "unseen_mIoU@3": 67.32,
+        "unseen_BIoU@3": 65.19
+      },
+      "geomem_prompt": {
+        "unseen_mIoU@1": 78.63,
+        "unseen_BIoU@1": 77.72,
+        "unseen_mIoU@2": 77.12,
+        "unseen_BIoU@2": 75.23,
+        "unseen_mIoU@3": 90.81,
+        "unseen_BIoU@3": 89.13
+      }
+    },
+    "ramen": {
+      "sam2_seq": {
+        "unseen_mIoU@1": 73.36,
+        "unseen_BIoU@1": 64.68,
+        "unseen_mIoU@2": 76.67,
+        "unseen_BIoU@2": 71.35,
+        "unseen_mIoU@3": 88.15,
+        "unseen_BIoU@3": 81.55
+      },
+      "sam2_pcd": {
+        "unseen_mIoU@1": 73.42,
+        "unseen_BIoU@1": 64.84,
+        "unseen_mIoU@2": 86.49,
+        "unseen_BIoU@2": 82.35,
+        "unseen_mIoU@3": 89.2,
+        "unseen_BIoU@3": 83.17
+      },
+      "geomem_mst": {
+        "unseen_mIoU@1": 73.58,
+        "unseen_BIoU@1": 65.05,
+        "unseen_mIoU@2": 92.32,
+        "unseen_BIoU@2": 85.14,
+        "unseen_mIoU@3": 92.58,
+        "unseen_BIoU@3": 85.18
+      },
+      "geomem_warp": {
+        "unseen_mIoU@1": 73.53,
+        "unseen_BIoU@1": 65.0,
+        "unseen_mIoU@2": 92.2,
+        "unseen_BIoU@2": 85.15,
+        "unseen_mIoU@3": 92.61,
+        "unseen_BIoU@3": 85.21
+      },
+      "geomem_prompt": {
+        "unseen_mIoU@1": 73.54,
+        "unseen_BIoU@1": 65.01,
+        "unseen_mIoU@2": 92.54,
+        "unseen_BIoU@2": 85.07,
+        "unseen_mIoU@3": 92.84,
+        "unseen_BIoU@3": 85.36
+      }
+    },
+    "teatime": {
+      "sam2_seq": {
+        "unseen_mIoU@1": 42.72,
+        "unseen_BIoU@1": 39.92,
+        "unseen_mIoU@2": 60.81,
+        "unseen_BIoU@2": 58.13,
+        "unseen_mIoU@3": 64.62,
+        "unseen_BIoU@3": 61.78
+      },
+      "sam2_pcd": {
+        "unseen_mIoU@1": 67.42,
+        "unseen_BIoU@1": 59.76,
+        "unseen_mIoU@2": 60.69,
+        "unseen_BIoU@2": 58.03,
+        "unseen_mIoU@3": 64.09,
+        "unseen_BIoU@3": 62.13
+      },
+      "geomem_mst": {
+        "unseen_mIoU@1": 69.62,
+        "unseen_BIoU@1": 66.53,
+        "unseen_mIoU@2": 66.42,
+        "unseen_BIoU@2": 62.44,
+        "unseen_mIoU@3": 70.11,
+        "unseen_BIoU@3": 65.68
+      },
+      "geomem_warp": {
+        "unseen_mIoU@1": 69.81,
+        "unseen_BIoU@1": 66.74,
+        "unseen_mIoU@2": 68.32,
+        "unseen_BIoU@2": 63.76,
+        "unseen_mIoU@3": 71.38,
+        "unseen_BIoU@3": 67.91
+      },
+      "geomem_prompt": {
+        "unseen_mIoU@1": 68.64,
+        "unseen_BIoU@1": 65.85,
+        "unseen_mIoU@2": 90.45,
+        "unseen_BIoU@2": 86.26,
+        "unseen_mIoU@3": 91.7,
+        "unseen_BIoU@3": 87.9
+      }
+    }
+  },
+  "overall": {
+    "sam2_seq": {
+      "unseen_mIoU@1": 56.74,
+      "unseen_mIoU@2": 68.35,
+      "unseen_mIoU@3": 73.71,
+      "unseen_BIoU@1": 52.43,
+      "unseen_BIoU@3": 69.92
+    },
+    "sam2_pcd": {
+      "unseen_mIoU@1": 71.59,
+      "unseen_mIoU@2": 73.95,
+      "unseen_mIoU@3": 75.53,
+      "unseen_BIoU@1": 65.72,
+      "unseen_BIoU@3": 72.0
+    },
+    "geomem_mst": {
+      "unseen_mIoU@1": 72.19,
+      "unseen_mIoU@2": 73.07,
+      "unseen_mIoU@3": 76.39,
+      "unseen_BIoU@1": 67.83,
+      "unseen_BIoU@3": 71.71
+    },
+    "geomem_warp": {
+      "unseen_mIoU@1": 71.29,
+      "unseen_mIoU@2": 72.51,
+      "unseen_mIoU@3": 77.1,
+      "unseen_BIoU@1": 67.06,
+      "unseen_BIoU@3": 72.77
+    },
+    "geomem_prompt": {
+      "unseen_mIoU@1": 73.6,
+      "unseen_mIoU@2": 86.7,
+      "unseen_mIoU@3": 91.78,
+      "unseen_BIoU@1": 69.53,
+      "unseen_BIoU@3": 87.46
+    }
+  }
+}
